@@ -1,0 +1,32 @@
+{
+  "name": "streambox",
+  "version": "1.0.0",
+  "description": "Video-sharing platform with asynchronous video processing and adaptive playback (HLS, BullMQ, Redis, PostgreSQL, Next.js)",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:api": "npm --prefix backend run dev:api",
+    "dev:worker": "npm --prefix backend run dev:worker",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "migrate": "npm --prefix backend run migrate",
+    "seed": "npm --prefix backend run seed",
+    "test:backend": "npm --prefix backend run test"
+  },
+  "keywords": [
+    "video-streaming",
+    "hls",
+    "ffmpeg",
+    "bullmq",
+    "redis",
+    "postgresql",
+    "nextjs",
+    "s3-direct-upload"
+  ],
+  "author": "Shubham Kumar",
+  "license": "MIT"
+}
